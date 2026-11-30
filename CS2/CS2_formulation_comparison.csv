@@ -1,11 +1,11 @@
-ncp,formulation,activation,solver,hessian,note,variables,constraints,t_build_s,t_solve_s,t_solve_sd,t_first_s,iters,ms_per_iter,objective,active pts,arc start,arc end,min slack,status
-1,ECE-FS,tanh,ipopt,exact,,2751,2748,0.3018,0.4702,0.0433,0.7927,73,6.441,0.15113892,9,0.3,0.7,0.0,optimal
-1,ECE-FS,tanh,cyipopt,exact,,2751,2748,0.2976,1.4797,0.0622,1.8183,73,20.27,0.15113892,9,0.3,0.7,0.0,optimal
-1,ECE-RS,tanh,ipopt,exact,,441,438,0.1583,0.2036,0.015,0.3279,12,16.966,0.15113892,9,0.3,0.7,0.0,optimal
-1,ECE-RS,tanh,cyipopt,exact,,441,438,0.1628,0.2145,0.0129,0.371,12,17.877,0.15113892,9,0.3,0.7,0.0,optimal
-1,EFE,tanh,cyipopt,exact,,294,291,0.0091,0.1857,0.0138,0.5118,12,15.473,0.15113888,9,0.3,0.7,0.0,optimal
-2,ECE-FS,tanh,ipopt,exact,,5371,5368,0.6196,0.7192,0.0539,1.2821,60,11.987,0.17260236,17,0.3,0.7,0.0,optimal
-2,ECE-FS,tanh,cyipopt,exact,,5371,5368,0.6179,3.3583,0.2382,3.8086,63,53.306,0.17260236,17,0.3,0.7,0.0,optimal
-2,ECE-RS,tanh,ipopt,exact,,861,858,0.1985,0.3535,0.0605,0.8114,14,25.253,0.17260236,17,0.3,0.7,0.0,optimal
-2,ECE-RS,tanh,cyipopt,exact,,861,858,0.1637,0.2709,0.0204,0.3976,14,19.353,0.17260236,17,0.3,0.7,0.0,optimal
-2,EFE,tanh,cyipopt,exact,,574,571,0.0083,0.1691,0.016,0.5342,14,12.081,0.17260232,17,0.3,0.7,0.0,optimal
+ncp,formulation,activation,solver,hessian,note,variables,constraints,t_prepare_s,t_build_s,t_solve_s,t_solve_sd,t_first_s,iters,ms_per_iter,objective,active pts,arc start,arc end,min slack,status
+1,ECE-FS,tanh,ipopt,exact,,2751,2748,0.0032,0.6046,0.6908,0.0988,1.0444,73,9.463,0.15113892,9,0.3,0.7,0.0,optimal
+1,ECE-FS,tanh,cyipopt,exact,,2751,2748,0.0029,0.5245,2.4989,0.1091,3.2855,73,34.231,0.15113892,9,0.3,0.7,0.0,optimal
+1,ECE-RS,tanh,ipopt,exact,,441,438,0.0019,0.2723,0.3299,0.0294,0.543,12,27.495,0.15113892,9,0.3,0.7,0.0,optimal
+1,ECE-RS,tanh,cyipopt,exact,,441,438,0.0033,0.2501,0.3237,0.0526,0.5951,12,26.975,0.15113892,9,0.3,0.7,0.0,optimal
+1,EFE,tanh,cyipopt,exact,,294,291,0.0284,0.0133,0.2663,0.046,1.0836,12,22.188,0.15113888,9,0.3,0.7,0.0,optimal
+2,ECE-FS,tanh,ipopt,exact,,5371,5368,0.0017,1.0236,1.1104,0.0501,2.331,60,18.506,0.17260236,17,0.3,0.7,0.0,optimal
+2,ECE-FS,tanh,cyipopt,exact,,5371,5368,0.0025,1.0625,4.9218,0.5186,6.5384,63,78.125,0.17260236,17,0.3,0.7,0.0,optimal
+2,ECE-RS,tanh,ipopt,exact,,861,858,0.0037,0.5765,0.6008,0.0383,1.2198,14,42.913,0.17260236,17,0.3,0.7,0.0,optimal
+2,ECE-RS,tanh,cyipopt,exact,,861,858,0.002,0.5365,0.6374,0.1015,1.2721,14,45.529,0.17260236,17,0.3,0.7,0.0,optimal
+2,EFE,tanh,cyipopt,exact,,574,571,0.0482,0.0246,0.412,0.0486,1.6057,14,29.431,0.17260232,17,0.3,0.7,0.0,optimal
